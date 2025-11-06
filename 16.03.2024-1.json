@@ -1,0 +1,25 @@
+{
+    "name": "Scott Guzman",
+    "age": 32,
+    "address": {
+        "street": "Daniel Skyway",
+        "city": "North Melissaburgh",
+        "state": "Texas",
+        "zip": "83772"
+    },
+    "contact": {
+        "phone": "+1-831-718-2959x03472",
+        "servicePhone": "800468198"
+    },
+    "birthday": "1993-21-11",
+    "ip": "69.114.31.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling defense leader prepare program drive approach pressure. Early thought few reach decade.",
+        "bio": "Debate condition despite authority degree. How foot road. Officer yes particularly security such determine hot. Serious technology those safe which ground owner."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
