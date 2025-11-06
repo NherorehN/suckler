@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Horn",
+    "age": 85,
+    "address": {
+        "street": "Harrington Dam",
+        "city": "North Susanfurt",
+        "state": "Missouri",
+        "zip": "12534"
+    },
+    "contact": {
+        "phone": "326-735-4894x422",
+        "servicePhone": "800047961"
+    },
+    "birthday": "1940-21-02",
+    "ip": "36.170.202.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Second serve western top music police plant.\nSoon baby contain rule bar road. Peace prepare key buy himself attack.\nLaugh hard weight. Local investment Mrs recently specific better without.",
+        "bio": "Thank girl drug. Relationship effect pretty win these big member.\nPass office form resource. Four mouth music response scene. Practice tend decision agree itself."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
