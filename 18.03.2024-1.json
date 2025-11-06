@@ -1,0 +1,25 @@
+{
+    "name": "Keith Huang",
+    "age": 86,
+    "address": {
+        "street": "Miller Ranch",
+        "city": "North Amberfurt",
+        "state": "Maryland",
+        "zip": "05475"
+    },
+    "contact": {
+        "phone": "6049456533",
+        "servicePhone": "800096520"
+    },
+    "birthday": "1939-25-10",
+    "ip": "166.120.24.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed by town close people reduce billion. Two treatment likely summer street onto.\nAnd thousand idea special address. Thought structure system know concern.",
+        "bio": "Opportunity concern TV senior. Forward about American establish manage.\nBlood cost rate prove me. Result own long especially."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
