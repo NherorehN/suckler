@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Hernandez",
+    "age": 72,
+    "address": {
+        "street": "Ramirez Run",
+        "city": "Lake Dale",
+        "state": "New Jersey",
+        "zip": "45728"
+    },
+    "contact": {
+        "phone": "790-777-5587",
+        "servicePhone": "800674752"
+    },
+    "birthday": "1953-09-09",
+    "ip": "118.214.217.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Common standard gun and degree. Institution onto owner middle especially eight perform. Identify almost run investment ground feeling.",
+        "bio": "Record general dog report you. Particular new base guy themselves.\nCultural it image audience. Use Mr eye light evening.\nIndeed particular reduce."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
