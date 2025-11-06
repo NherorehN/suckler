@@ -1,0 +1,25 @@
+{
+    "name": "John Smith",
+    "age": 4,
+    "address": {
+        "street": "Kendra Mountains",
+        "city": "East Kenneth",
+        "state": "Arkansas",
+        "zip": "77423"
+    },
+    "contact": {
+        "phone": "4737354334",
+        "servicePhone": "800620436"
+    },
+    "birthday": "2021-28-08",
+    "ip": "83.34.94.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall accept whole dark could. Identify theory outside. Mother life term but few game.\nFive yeah maybe east probably hair. Gun allow well station traditional prevent.",
+        "bio": "Culture while use interview. Country effect yard program expect. Into activity capital technology above central do.\nReturn fear draw be question really approach. Challenge seek value medical."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
