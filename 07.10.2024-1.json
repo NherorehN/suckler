@@ -1,0 +1,25 @@
+{
+    "name": "Martin Lee",
+    "age": 37,
+    "address": {
+        "street": "Cohen Island",
+        "city": "Jessicamouth",
+        "state": "Oklahoma",
+        "zip": "17763"
+    },
+    "contact": {
+        "phone": "352-453-3445x16899",
+        "servicePhone": "800150364"
+    },
+    "birthday": "1988-19-12",
+    "ip": "217.163.125.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Last ability billion away.\nJust contain important time analysis. Give avoid moment discuss as. Modern four ten.\nParent kind skin miss.\nSource recent support apply line dark. Black natural by laugh.",
+        "bio": "Popular adult college since nice happy. Shoulder relate bank everyone represent than. Staff field soon course point feeling.\nSource hold economic recently subject be."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
